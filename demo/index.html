@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wave Classifier Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <h1>Wave Classifier</h1>
+    <p class="instructions">Click on the graph to place points. Draw a sine, square, or sawtooth wave.</p>
+
+    <div class="graph-container">
+      <canvas id="graph" width="600" height="400"></canvas>
+    </div>
+
+    <div class="controls">
+      <div class="prediction-area">
+        <label for="prediction-output">Predicted wave:</label>
+        <input type="text" id="prediction-output" readonly value="—" />
+      </div>
+      <button type="button" id="reset-btn">Reset</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

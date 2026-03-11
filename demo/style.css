@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #1a1b26;
+  color: #a9b1d6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  background: #24283b;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+  color: #7aa2f7;
+}
+
+.instructions {
+  margin: 0 0 1.5rem 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.graph-container {
+  background: #16161e;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+#graph {
+  display: block;
+  cursor: crosshair;
+  border-radius: 4px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.prediction-area {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.prediction-area label {
+  font-size: 0.9rem;
+}
+
+#prediction-output {
+  width: 140px;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  background: #16161e;
+  border: 1px solid #414868;
+  border-radius: 6px;
+  color: #a9b1d6;
+  text-align: center;
+}
+
+#reset-btn {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.95rem;
+  background: #7aa2f7;
+  color: #1a1b26;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#reset-btn:hover {
+  background: #89b4fa;
+}
+
+#reset-btn:active {
+  transform: scale(0.98);
+}
